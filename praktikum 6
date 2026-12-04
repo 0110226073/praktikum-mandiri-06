@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengolah Nilai Mahasiswa</title>
+</head>
+<body>
+
+    <h1>Pengolah Nilai Mahasiswa</h1>
+    <p>Praktikum 6 - Basic JavaScript</p>
+
+    <script>
+
+        const nama = "Erina Melati";
+
+        // Nilai mahasiswa
+        const tugas = 80;
+        const uts = 70;
+        const uas = 90;
+
+        // Menghitung nilai akhir
+        const nilaiAkhir =
+            (tugas * 0.30) +
+            (uts * 0.30) +
+            (uas * 0.40);
+
+        // Menentukan status kelulusan
+        let status;
+
+        if (nilaiAkhir >= 60) {
+            status = "LULUS";
+        } else {
+            status = "TIDAK LULUS";
+        }
+
+        // Menampilkan hasil
+        console.log("===== HASIL NILAI MAHASISWA =====");
+        console.log("Nama Mahasiswa:", nama);
+        console.log("Nilai Tugas:", tugas);
+        console.log("Nilai UTS:", uts);
+        console.log("Nilai UAS:", uas);
+        console.log("Nilai Akhir:", nilaiAkhir);
+        console.log("Status Kelulusan:", status);
+
+    </script>
+
+</body>
+</html>
